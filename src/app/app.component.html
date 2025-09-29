@@ -1,0 +1,25 @@
+<div class="top-menu">
+    <img class="logo"
+         src="https://angular-academy.s3.amazonaws.com/main-logo/main-page-logo-small-hat.png">
+</div>
+<!-- <div [innerHTML]="unsafeHtml | sanitizeInnerHtml"></div> -->
+
+<div class="courses ">
+
+@for (course of courses ; track course.id) {
+
+    <course-card [course]="course">
+        
+    <course-image [src]="course.iconUrl">
+
+    </course-image>
+
+       <div  highlightText class="course-description" >
+        {{course.longDescription }}      
+       </div>
+     <!-- [innerHTML]="course.longDescription | sanitizeInnerHtml"> -->
+
+    </course-card>
+}
+
+</div>
